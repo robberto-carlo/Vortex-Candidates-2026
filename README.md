@@ -25,6 +25,16 @@ The system uses **Python, OpenCV, and serial communication between the Raspberry
 
 ---
 
+## Competition Result
+
+**Team Vortex earned third place at the Candidates 2026 competition.**
+
+<p align="center">
+  <img src="assets/images/Vortex-Third-Place-2026.png" alt="Team Vortex celebrating third place at Candidates 2026" width="700">
+</p>
+
+---
+
 ## Setup
 
 ### Clone Repository
